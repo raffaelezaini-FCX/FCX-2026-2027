@@ -270,7 +270,13 @@
       "harvey d.",
       "del grosso t."
     ],
-    "starters": [],
+    "starters": [
+      "nys t.",
+      "mason c.",
+      "nieuwenhuis j.",
+      "michels j.",
+      "del grosso t."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
@@ -287,7 +293,13 @@
       "corsus y.",
       "del grosso t."
     ],
-    "starters": [],
+    "starters": [
+      "orts f.",
+      "meeussen w.",
+      "wyseure j.",
+      "nys t.",
+      "del grosso t."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
