@@ -270,7 +270,13 @@
       "harvey d.",
       "orts f."
     ],
-    "starters": [],
+    "starters": [
+      "bellens j.",
+      "mason c.",
+      "michels j.",
+      "harvey d.",
+      "orts f."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
@@ -287,7 +293,13 @@
       "corsus y.",
       "kuypers g."
     ],
-    "starters": [],
+    "starters": [
+      "orts f.",
+      "meeussen w.",
+      "wyseure j.",
+      "corsus y.",
+      "kuypers g."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
