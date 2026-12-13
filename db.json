@@ -278,7 +278,13 @@
       "orts f.",
       "haverdings d."
     ],
-    "starters": [],
+    "starters": [
+      "mason c.",
+      "nieuwenhuis j.",
+      "michels j.",
+      "orts f.",
+      "haverdings d."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
@@ -295,7 +301,13 @@
       "kuypers g.",
       "verstrynge e."
     ],
-    "starters": [],
+    "starters": [
+      "orts f.",
+      "meeussen w.",
+      "wyseure j.",
+      "kuypers g.",
+      "verstrynge e."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
