@@ -278,7 +278,13 @@
       "van der poel m.",
       "van aert w."
     ],
-    "starters": [],
+    "starters": [
+      "bellens j.",
+      "mason c.",
+      "michels j.",
+      "haverdings d.",
+      "sparfel a."
+    ],
     "tradeDone": false,
     "initialBudget": 170
   },
@@ -295,7 +301,13 @@
       "van der poel m.",
       "groenendal b."
     ],
-    "starters": [],
+    "starters": [
+      "meeussen w.",
+      "wyseure j.",
+      "kuypers g.",
+      "verstrynge e.",
+      "sparfel a."
+    ],
     "tradeDone": false,
     "initialBudget": 170
   },
