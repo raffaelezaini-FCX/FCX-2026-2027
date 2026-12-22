@@ -294,21 +294,20 @@
     "budget": 16,
     "roster": [
       "meeussen w.",
-      "wyseure j.",
       "kuypers g.",
       "verstrynge e.",
       "sparfel a.",
       "van der poel m.",
-      "groenendal b."
+      "groenendal b.",
+      "nys t."
     ],
     "starters": [
       "meeussen w.",
-      "wyseure j.",
       "kuypers g.",
       "verstrynge e.",
       "sparfel a."
     ],
-    "tradeDone": false,
+    "tradeDone": true,
     "initialBudget": 170
   },
   "raceCount": 17,
