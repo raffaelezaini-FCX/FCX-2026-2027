@@ -278,7 +278,13 @@
       "nys t.",
       "vandebosch t."
     ],
-    "starters": [],
+    "starters": [
+      "bellens j.",
+      "mason c.",
+      "michels j.",
+      "nys t.",
+      "vandebosch t."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
@@ -295,7 +301,13 @@
       "nys t.",
       "hermans q."
     ],
-    "starters": [],
+    "starters": [
+      "meeussen w.",
+      "kuypers g.",
+      "verstrynge e.",
+      "nys t.",
+      "hermans q."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
