@@ -286,7 +286,13 @@
       "vantourenhout m.",
       "fontana f."
     ],
-    "starters": [],
+    "starters": [
+      "haverdings d.",
+      "nys t.",
+      "van aert w.",
+      "vantourenhout m.",
+      "fontana f."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
@@ -303,7 +309,13 @@
       "del grosso t.",
       "van aert w."
     ],
-    "starters": [],
+    "starters": [
+      "meeussen w.",
+      "kuypers g.",
+      "groenendal b.",
+      "hermans q.",
+      "van aert w."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
