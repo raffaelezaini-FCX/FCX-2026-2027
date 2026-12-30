@@ -286,7 +286,13 @@
       "del grosso t.",
       "vantourenhout m."
     ],
-    "starters": [],
+    "starters": [
+      "haverdings d.",
+      "nys t.",
+      "vandebosch t.",
+      "del grosso t.",
+      "vantourenhout m."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
@@ -303,7 +309,13 @@
       "del grosso t.",
       "nys t."
     ],
-    "starters": [],
+    "starters": [
+      "meeussen w.",
+      "kuypers g.",
+      "groenendal b.",
+      "del grosso t.",
+      "nys t."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
