@@ -286,7 +286,13 @@
       "van der poel m.",
       "kuhn k."
     ],
-    "starters": [],
+    "starters": [
+      "bellens j.",
+      "nys t.",
+      "van aert w.",
+      "fontana f.",
+      "kuhn k."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
@@ -303,7 +309,13 @@
       "corsus y.",
       "michels j."
     ],
-    "starters": [],
+    "starters": [
+      "meeussen w.",
+      "kuypers g.",
+      "groenendal b.",
+      "corsus y.",
+      "michels j."
+    ],
     "tradeDone": true,
     "initialBudget": 170
   },
